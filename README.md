@@ -1,9 +1,16 @@
 # Durga Prasad Vodiboyina
 
-Final-year B.Sc. Computer Science (AI) student from Vijayawada, focused on workflow automation with n8n — webhooks, REST APIs and AI agents.
+**AI Automation Developer** — Vijayawada, India
 
-**Currently building:** 7 n8n automation projects — each one is published here as it is completed, with its workflow file, a short README and a demo.
+I build AI agents and connected systems that answer enquiries, take bookings and orders, follow up leads, and keep business records updated automatically.
 
-**Skills:** n8n · Workflow Automation · REST APIs · Webhooks · JSON · AI Agents · Prompt Engineering · Python · JavaScript · Data Processing
+**Portfolio:** https://prasad-automation.pages.dev
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/durga-prasad-vodiboyina-898857341)
+## Live systems
+- **LeadKadam** — business leads scored and followed up on one pipeline board
+- **Pizza Adda** — ordering agent with stock, totals and kitchen queue
+- **BrightSmile Dental Clinic** — booking agent answering patients in their own language
+- **MoodJokes** — instant personalised jokes from name, date and mood
+
+Final-year BSc Computer Science with AI, Aditya Degree College.
+Open to AI automation internships and freelance projects.
